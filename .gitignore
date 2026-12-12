@@ -1,0 +1,4 @@
+.DS_Store
+mac/rflook
+*.zip
+__pycache__/
