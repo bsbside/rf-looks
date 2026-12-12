@@ -1,5 +1,5 @@
 TITLE "RF Natural"
-# Original look by Build and Recycle. sRGB in / sRGB out.
+# RF Looks (github.com/bsbside/rf-looks). Original look. sRGB in / sRGB out.
 LUT_3D_SIZE 33
 DOMAIN_MIN 0.0 0.0 0.0
 DOMAIN_MAX 1.0 1.0 1.0
